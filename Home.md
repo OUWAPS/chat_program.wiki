@@ -14,4 +14,6 @@
 * python 3.7.3(최신버전에서 사용함)
 * 별도의 어플리케이션 프로그램없이 명령 프롬프트를 이용해 누구나 쉽게 이용가능
 
+## 사용한 오픈소스
+https://github.com/guantau/python-socket-example
 
